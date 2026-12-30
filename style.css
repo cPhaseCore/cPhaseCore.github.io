@@ -230,6 +230,7 @@ a:hover {
 :root:has(#experience:target) .nav a[href="#experience"],
 :root:has(#projects:target) .nav a[href="#projects"],
 :root:has(#education:target) .nav a[href="#education"],
+:root:has(#beyond-code:target) .nav a[href="#beyond-code"],
 :root:not(:has(:target)) .nav a[href="#about"] {
   background: var(--tint);
   color: var(--accent-a);
@@ -348,6 +349,14 @@ a:hover {
   border-radius: 999px;
 }
 
+.chip img {
+  display: inline-block;
+  vertical-align: middle;
+  width: 16px;
+  height: 16px;
+  margin-right: 6px;
+}
+
 .project-chip {
   display: inline-block;
   margin-top: 8px;
@@ -398,6 +407,63 @@ a:hover {
   font-weight: normal;
 }
 
+/* Beyond Code */
+.interests {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 16px;
+}
+
+.interest {
+  display: flex;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.interest svg {
+  width: 30px;
+  flex-shrink: 0;
+  align-self: start;
+  fill: none;
+  stroke: var(--accent-a);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.interest h3 {
+  margin: 0;
+  color: var(--mint);
+  font-size: 18px;
+}
+
+.interest p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.guitar {
+  grid-row: span 2;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.guitar img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  flex-grow: 1;
+}
+
+.guitar div {
+  padding: 0 18px 18px;
+}
+
 /* Responsive layout */
 @media (max-width: 1000px) {
   .projects {
@@ -420,7 +486,8 @@ a:hover {
   .content {
     padding: var(--space-4);
   }
-  .projects {
+  .projects,
+  .interests {
     grid-template-columns: 1fr;
   }
 }
