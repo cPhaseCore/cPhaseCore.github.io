@@ -1,39 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Jamal Bashour-Software Developer</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <link rel="stylesheet" href="style.css" />
   <body>
     <main class="wrap">
       <aside class="cover" aria-label="Cover">
         <div class="me">
-          <div class="avatar" role="img" aria-label="Profile photo">
-            <img
-              src="Images/MyImage.png"
-              alt="Your Name portrait"
-              loading="lazy"
-            />
+          <div class="avatar">
+            <img src="Images/MyImage.png" alt="Portrait of Jamal Bashour" loading="lazy" />
           </div>
           <div>
             <h1 class="name">JAMAL BASHOUR</h1>
             <p class="role">Software Developer</p>
           </div>
           <div class="social" aria-label="Quick links">
-            <a href="mailto:bashourjamal2001bj@gmail.com"
-              >bashourjamal2001bj@gmail.com</a
-            >
-            <a
-              href="https://www.linkedin.com/in/jamal-bashour-a26630282"
-              target="_blank"
-              rel="noopener"
-              >LinkedIn</a
-            >
-            <a href="https://github.com/K4ISER-X" target="_blank" rel="noopener"
-              >GitHub</a
-            >
+            <a href="mailto:bashourjamal2001bj@gmail.com">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M2 21a2 2 0 0 1-2-2V6a3 3 0 0 1 4.8-2.4L12 9l7.2-5.4A3 3 0 0 1 24 6v13a2 2 0 0 1-2 2h-3V10.5l-7 5.25-7-5.25V21Z"
+                />
+              </svg>
+              bashourjamal2001bj@gmail.com
+            </a>
+            <a href="https://www.linkedin.com/in/jamal-bashour-a26630282" target="_blank" rel="noopener">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                <path
+                  fill-rule="evenodd"
+                  d="M1.5 0h13A1.5 1.5 0 0 1 16 1.5v13a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 0 14.5v-13A1.5 1.5 0 0 1 1.5 0ZM2 6h2.5v8H2zm1.25-4a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 1 0 0-2.9ZM6 6h2.4v1.1c.5-.85 1.4-1.3 2.5-1.3 2.3 0 3.1 1.5 3.1 3.7V14h-2.5V9.9c0-1.2-.35-1.95-1.4-1.95-1.1 0-1.6.8-1.6 2V14H6Z"
+                />
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/K4ISER-X" target="_blank" rel="noopener">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                <path
+                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38l-.01-1.49c-2.23.49-2.7-1.08-2.7-1.08-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.23.82 1.23.82.72 1.23 1.88.88 2.34.67.07-.52.28-.88.51-1.08-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82A7.66 7.66 0 0 1 8 3.72c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.74-3.66 3.94.29.25.54.74.54 1.49v2.34c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"
+                />
+              </svg>
+              GitHub
+            </a>
           </div>
         </div>
         <nav class="nav" aria-label="Section navigation">
@@ -48,20 +57,21 @@
         <section id="about" class="section" aria-labelledby="about-title">
           <h2 id="about-title">About</h2>
           <p class="lead">
-              Software Engineering student at Polytechnique Montréal with experience across systems, 
-              backend, and application development using C++, C#/.NET, and Java/Spring Boot. My work spans APIs, 
-              databases, user-facing applications, and software architecture, with projects covering the 
-              development lifecycle from design and implementation to testing and deployment. 
-              I’m interested in building complete software systems and expanding across the full 
-              application stack, with a particular interest in system design and software architecture.
+            Software Engineering student at Polytechnique Montréal with experience across systems,
+            backend, and application development using C++, C#/.NET, and Java/Spring Boot. My work spans
+            APIs, databases, user-facing applications, and software architecture, with projects covering
+            the development lifecycle from design and implementation to testing and deployment. I’m
+            interested in building complete software systems and expanding across the full application
+            stack, with a particular interest in system design and software architecture.
           </p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">Montreal, Canada</span>
             <span class="chip">French</span>
             <span class="chip">English</span>
             <span class="chip">Arabic</span>
           </div>
         </section>
+
         <section id="experience" class="section" aria-labelledby="experience-title">
           <h2 id="experience-title">Professional Experience</h2>
           <div class="experience-item">
@@ -69,14 +79,35 @@
             <p class="role-title">Backend Developer Intern</p>
             <p class="duration">August 2026 – December 2026</p>
             <ul class="experience-list">
-              <li> Engineered a Git-tag-triggered content release pipeline using CI/CD, Kubernetes jobs, and versioned cloud object storage, enabling independent content releases and rollback without service redeployment.
-              <li> Implemented dynamic configuration loading and hot reloading across Java services, allowing station lineups, rankings, templates, and translations to update without restarts while preserving last-known-good configurations.
-              <li> Developed JWT-based authorization across three Java services, enforcing subscription entitlements while maintaining backward compatibility.
-              <li> Developed and maintained backend microservices using Java and Spring Boot within a production media platform.</li>
-              <li> Refactored streaming and advertising APIs across Spring Boot microservices, implementing partner-specific routing, configuration overrides, and backward-compatible service integrations.
-              <li> Implemented and modified REST API endpoints, application services, and database-integrated components across existing microservices.</li>
+              <li>
+                Engineered a Git-tag-triggered content release pipeline using CI/CD, Kubernetes jobs, and
+                versioned cloud object storage, enabling independent content releases and rollback
+                without service redeployment.
+              </li>
+              <li>
+                Implemented dynamic configuration loading and hot reloading across Java services,
+                allowing station lineups, rankings, templates, and translations to update without
+                restarts while preserving last-known-good configurations.
+              </li>
+              <li>
+                Developed JWT-based authorization across three Java services, enforcing subscription
+                entitlements while maintaining backward compatibility.
+              </li>
+              <li>
+                Developed and maintained backend microservices using Java and Spring Boot within a
+                production media platform.
+              </li>
+              <li>
+                Refactored streaming and advertising APIs across Spring Boot microservices, implementing
+                partner-specific routing, configuration overrides, and backward-compatible service
+                integrations.
+              </li>
+              <li>
+                Implemented and modified REST API endpoints, application services, and
+                database-integrated components across existing microservices.
+              </li>
             </ul>
-            <div class="chips" style="margin-top: 10px">
+            <div class="chips">
               <span class="chip">Java</span>
               <span class="chip">Spring Boot</span>
               <span class="chip">Docker</span>
@@ -95,19 +126,34 @@
               <span class="chip">Time Management</span>
             </div>
           </div>
-          <br>
+          <br />
           <div class="experience-item">
             <h3>Matrox Graphics Inc. <span class="location">Dorval, QC</span></h3>
             <p class="role-title">Software Engineering Intern – SDK & Developer Tools</p>
             <p class="duration">January 2026 – April 2026</p>
             <ul class="experience-list">
-              <li>Contributed to the development and maintenance of C++ SDK components used by external developers to interface with Matrox video and graphics products.</li>
-              <li>Worked on developer-facing tools built with Electron and Angular, improving usability and cross-platform behavior on Windows and Linux.</li>
-              <li>Investigated and resolved cross-platform UI discrepancies by analyzing XML layouts, runtime behavior, and OS-specific rendering differences.</li>
-              <li>Assisted in debugging, testing, and validating features related to video configuration, signal management, and system-level integrations.</li>
-              <li>Used Git, JIRA, and internal documentation to follow professional software development workflows.</li>
+              <li>
+                Contributed to the development and maintenance of C++ SDK components used by external
+                developers to interface with Matrox video and graphics products.
+              </li>
+              <li>
+                Worked on developer-facing tools built with Electron and Angular, improving usability and
+                cross-platform behavior on Windows and Linux.
+              </li>
+              <li>
+                Investigated and resolved cross-platform UI discrepancies by analyzing XML layouts,
+                runtime behavior, and OS-specific rendering differences.
+              </li>
+              <li>
+                Assisted in debugging, testing, and validating features related to video configuration,
+                signal management, and system-level integrations.
+              </li>
+              <li>
+                Used Git, JIRA, and internal documentation to follow professional software development
+                workflows.
+              </li>
             </ul>
-            <div class="chips" style="margin-top: 10px">
+            <div class="chips">
               <span class="chip">C++</span>
               <span class="chip">Java</span>
               <span class="chip">Electron</span>
@@ -124,10 +170,11 @@
             </div>
           </div>
         </section>
+
         <section id="technical-skills" class="section" aria-labelledby="skills-title">
           <h2 id="skills-title">Skills</h2>
           <p class="muted"><strong>Programming & Markup Languages:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">C#</span>
             <span class="chip">C++</span>
             <span class="chip">C</span>
@@ -139,7 +186,7 @@
             <span class="chip">CSS</span>
           </div>
           <p class="muted"><strong>Frameworks & Technologies:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">Spring Boot</span>
             <span class="chip">ASP.NET Core</span>
             <span class="chip">.NET</span>
@@ -152,20 +199,20 @@
             <span class="chip">Angular</span>
           </div>
           <p class="muted"><strong>Databases:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">SQL Server</span>
             <span class="chip">MySQL</span>
             <span class="chip">MongoDB</span>
           </div>
           <p class="muted"><strong>Version Control:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">Git</span>
             <span class="chip">Github</span>
             <span class="chip">GitLab</span>
             <span class="chip">BitBucket</span>
           </div>
           <p class="muted"><strong>Concepts & Practices:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">Multi-Layered Software Architecture</span>
             <span class="chip">OOP</span>
             <span class="chip">Procedural Programming</span>
@@ -180,12 +227,12 @@
             <span class="chip">Separation of concerns</span>
           </div>
           <p class="muted"><strong>Operating Systems:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">Windows</span>
             <span class="chip">Linux (Debian, Ubuntu, Fedora)</span>
           </div>
           <p class="muted"><strong>Networking:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">TCP/IP</span>
             <span class="chip">DHCP</span>
             <span class="chip">MAC</span>
@@ -194,12 +241,12 @@
             <span class="chip">VPN</span>
           </div>
           <p class="muted"><strong>AI:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">AI Skills</span>
             <span class="chip">MCPs</span>
           </div>
           <p class="muted"><strong>Other Skills:</strong></p>
-          <div class="chips" style="margin-top: 10px">
+          <div class="chips">
             <span class="chip">Obsidian</span>
             <span class="chip">Notion</span>
             <span class="chip">LaTeX</span>
@@ -210,21 +257,24 @@
             <span class="chip">Figma</span>
           </div>
         </section>
+
         <section id="projects" class="section" aria-labelledby="proj-title">
           <h2 id="proj-title">Selected Projects</h2>
 
           <div class="projects">
             <a
               class="proj"
-              href="https://gitshare.me/repo/076291a6-e785-405f-96d7-1eb44d87e20a" 
+              href="https://gitshare.me/repo/076291a6-e785-405f-96d7-1eb44d87e20a"
               target="_blank"
               aria-label="BookIt"
             >
-              <h3>BookIt – Multi-Business Booking API <span class="in-progress">(In Development)</span></h3>
+              <h3>
+                BookIt – Multi-Business Booking API <span class="in-progress">(In Development)</span>
+              </h3>
               <p class="muted">
-                Backend booking system designed for service-based businesses, 
-                featuring provider scheduling, appointment management, authentication, 
-                and business-level authorization through a secure REST API.
+                Backend booking system designed for service-based businesses, featuring provider
+                scheduling, appointment management, authentication, and business-level authorization
+                through a secure REST API.
               </p>
               <span class="project-chip">C#</span>
               <span class="project-chip">ASP.NET Core</span>
@@ -238,16 +288,16 @@
             </a>
             <a
               class="proj"
-              href="https://gitshare.me/repo/f33f38be-e1d4-4c01-bcba-4a70f0802737" 
+              href="https://gitshare.me/repo/f33f38be-e1d4-4c01-bcba-4a70f0802737"
               target="_blank"
               aria-label="Database Backup Windows Service"
             >
               <h3>Database Backup Windows Service</h3>
               <p class="muted">
-                Windows Service that generates backup files of a database at regular intervals
-                , with retention cleanup automatically deleting old backup files after reaching
-                a certain threshold. The service allows the user to configure the database info
-                and the interval at which the backups get generated through a custom MSI installer.
+                Windows Service that generates backup files of a database at regular intervals , with
+                retention cleanup automatically deleting old backup files after reaching a certain
+                threshold. The service allows the user to configure the database info and the interval at
+                which the backups get generated through a custom MSI installer.
               </p>
               <span class="project-chip">Windows Services</span>
               <span class="project-chip">Automation</span>
@@ -259,15 +309,14 @@
             </a>
             <a
               class="proj"
-              href="https://gitshare.me/repo/2763c13e-5dfc-4202-a5f1-b1df6b87cb52" 
+              href="https://gitshare.me/repo/2763c13e-5dfc-4202-a5f1-b1df6b87cb52"
               target="_blank"
               aria-label="Driving License Management System"
             >
               <h3>Driving License Management System</h3>
               <p class="muted">
-                Multi-layer desktop application managing license applications,
-                renewals, and tests with Role-Based Access and data integrity
-                controls.
+                Multi-layer desktop application managing license applications, renewals, and tests with
+                Role-Based Access and data integrity controls.
               </p>
               <span class="project-chip">C#</span>
               <span class="project-chip">OOP</span>
@@ -280,12 +329,16 @@
               <span class="project-chip">Business Layer</span>
               <span class="project-chip">Presentation Layer</span>
             </a>
-            <a class="proj" href="https://gitshare.me/repo/944fc82f-2bdb-46c5-b515-c1bf6a34cb80" target="_blank" aria-label="Bank Management System">
-              <h3>Bank Managment System</h3>
+            <a
+              class="proj"
+              href="https://gitshare.me/repo/944fc82f-2bdb-46c5-b515-c1bf6a34cb80"
+              target="_blank"
+              aria-label="Bank Management System"
+            >
+              <h3>Bank Management System</h3>
               <p class="muted">
-                Modular C++ console application handling deposits, withdrawals, and
-                client records with authentication, permission masks, and
-                file-based data storage.
+                Modular C++ console application handling deposits, withdrawals, and client records with
+                authentication, permission masks, and file-based data storage.
               </p>
               <span class="project-chip">C++</span>
               <span class="project-chip">OOP</span>
@@ -294,12 +347,16 @@
               <span class="project-chip">Authentication</span>
               <span class="project-chip">Permission Masks</span>
             </a>
-            <a class="proj" href="https://gitshare.me/repo/6aa40177-a410-44db-9ee7-a85efc7275e6" target="_blank" aria-label="Mobile Robot Control System">
+            <a
+              class="proj"
+              href="https://gitshare.me/repo/6aa40177-a410-44db-9ee7-a85efc7275e6"
+              target="_blank"
+              aria-label="Mobile Robot Control System"
+            >
               <h3>MOBILE ROBOT CONTROL SYSTEM</h3>
               <p class="muted">
-                Embedded C++ project implementing sensor-driven navigation and
-                actuator control for an autonomous robot within a
-                multidisciplinary university team.
+                Embedded C++ project implementing sensor-driven navigation and actuator control for an
+                autonomous robot within a multidisciplinary university team.
               </p>
               <span class="project-chip">C++</span>
               <span class="project-chip">C</span>
@@ -309,36 +366,48 @@
               <span class="project-chip">Embedded Systems</span>
               <span class="project-chip">Sensor Integration</span>
             </a>
-            <a class="proj" href="https://gitshare.me/repo/814b8ce3-348d-4a86-862a-501f78ad9a6b" target="_blank" aria-label="ATM Simulation System">
+            <a
+              class="proj"
+              href="https://gitshare.me/repo/814b8ce3-348d-4a86-862a-501f78ad9a6b"
+              target="_blank"
+              aria-label="ATM Simulation System"
+            >
               <h3>ATM SIMULATION SYSTEM</h3>
               <p class="muted">
-                Procedural C++ project simulating ATM operations such as
-                authentication, deposits, and withdrawals with structured
-                file-based data handling.
+                Procedural C++ project simulating ATM operations such as authentication, deposits, and
+                withdrawals with structured file-based data handling.
               </p>
               <span class="project-chip">C++</span>
               <span class="project-chip">Procedural Programming</span>
               <span class="project-chip">File I/O</span>
             </a>
-            <a class="proj" href="https://gitshare.me/repo/429bac3e-6d8f-4251-9677-a3c72eaa7992" target="_blank" aria-label="A11y Audit Toolkit">
+            <a
+              class="proj"
+              href="https://gitshare.me/repo/429bac3e-6d8f-4251-9677-a3c72eaa7992"
+              target="_blank"
+              aria-label="Tic-Tac-Toe Game"
+            >
               <h3>TIC-TAC-TOE GAME</h3>
               <p class="muted">
-                Interactive two-player game built with C# and Windows Forms,
-                featuring turn-based logic, visual board updates, and automatic
-                win or draw detection. Includes restart functionality, custom
-                graphics for X and O, and a manually rendered game grid.
+                Interactive two-player game built with C# and Windows Forms, featuring turn-based logic,
+                visual board updates, and automatic win or draw detection. Includes restart
+                functionality, custom graphics for X and O, and a manually rendered game grid.
               </p>
               <span class="project-chip">C#</span>
               <span class="project-chip">Event Handling</span>
               <span class="project-chip">WinForms</span>
             </a>
-            <a class="proj" href="https://gitshare.me/repo/86331364-e226-4ec5-812b-7095ba37e55c" target="_blank" aria-label="A11y Audit Toolkit">
+            <a
+              class="proj"
+              href="https://gitshare.me/repo/86331364-e226-4ec5-812b-7095ba37e55c"
+              target="_blank"
+              aria-label="C++ Utility Library"
+            >
               <h3>C++ UTILITY LIBRARY</h3>
               <p class="muted">
-                Comprehensive C++ library providing reusable functions for
-                numeric operations, randomization, array and matrix handling,
-                string encryption, and date utilities to streamline future
-                projects and reinforce modular programming practices.
+                Comprehensive C++ library providing reusable functions for numeric operations,
+                randomization, array and matrix handling, string encryption, and date utilities to
+                streamline future projects and reinforce modular programming practices.
               </p>
               <span class="project-chip">C++</span>
               <span class="project-chip">Reusable Components</span>
@@ -348,12 +417,10 @@
             </a>
           </div>
         </section>
+
         <section id="education" class="section" aria-labelledby="edu-title">
           <h2 id="edu-title">Education</h2>
-          <p>
-            <strong>B.Sc. in Software Engineering</strong><br />Polytechnique
-            Montréal • 2024-2028
-          </p>
+          <p><strong>B.Sc. in Software Engineering</strong><br />Polytechnique Montréal • 2024-2028</p>
           <p>Relevant Coursework:</p>
           <ul class="muted">
             <li>INF1015 – Advanced Object-Oriented Programming</li>
